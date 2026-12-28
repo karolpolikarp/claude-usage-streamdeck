@@ -255,7 +255,7 @@
         <a class="btn btn-ghost" href="https://github.com/karolpolikarp/claude-usage-streamdeck/stargazers">★ Star<span class="count" id="stars">—</span></a>
       </div>
       <ul class="facts">
-        <li>no telemetry</li>
+        <li>no telemetry in the plugin</li>
         <li>no API key</li>
         <li>no build step</li>
       </ul>
@@ -333,6 +333,12 @@ cp -R com.karolp.claudelimits.sdPlugin \
         <dt>network</dt>
         <dd><strong>Two hosts, nothing else.</strong> Anthropic's API for usage, and the
         token endpoint when a refresh is due. No telemetry, no analytics, no third parties.</dd>
+      </div>
+      <div class="row">
+        <dt>this page</dt>
+        <dd><strong>The page counts visits; the plugin does not.</strong> It records the page view, referring
+        site, language, device type, country, scroll depth and clicks on a server I run. No cookies, nothing stored
+        on your device. Browsers sending Do Not Track or Global Privacy Control are not counted.</dd>
       </div>
       <div class="row">
         <dt>transcripts</dt>
@@ -526,6 +532,7 @@ cp -R com.karolp.claudelimits.sdPlugin \
     .catch(function () {});
 })();
 </script>
+<script defer src="pomiar.js?v=54a15b854e" data-strona="claude-usage" data-hosty="karolwilczynski.com www.karolwilczynski.com" data-sciezki="/claude-usage-streamdeck/"></script>
 
 </body>
 </html>
