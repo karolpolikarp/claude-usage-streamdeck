@@ -336,9 +336,12 @@ cp -R com.karolp.claudelimits.sdPlugin \
       </div>
       <div class="row">
         <dt>this page</dt>
-        <dd><strong>The page counts visits; the plugin does not.</strong> It records the page view, referring
-        site, language, device type, country, scroll depth and clicks on a server I run. No cookies, nothing stored
-        on your device. Browsers sending Do Not Track or Global Privacy Control are not counted.</dd>
+        <dd><strong>The page counts visits; the plugin does not.</strong> It records when the page was opened and
+        for how long, the referring site or link tag, language, device type, browser and system, window width,
+        country, scroll depth and clicks. If a script on the page fails, it also records the type of error and its
+        place in the code, not the message. The records go to a server I run and are deleted from its database after
+        365 days. No cookies, nothing stored on your device. Browsers sending Do Not Track or Global Privacy Control
+        are not counted.</dd>
       </div>
       <div class="row">
         <dt>transcripts</dt>
@@ -369,6 +372,8 @@ cp -R com.karolp.claudelimits.sdPlugin \
   </div>
 </footer>
 
+<!-- Visit counter. It stands before the page's own script, without defer, so it also sees errors thrown while that script starts. -->
+<script src="pomiar.js?v=8acecb0688" data-strona="claude-usage" data-hosty="karolwilczynski.com www.karolwilczynski.com" data-sciezki="/claude-usage-streamdeck/"></script>
 <script>
 (function () {
   "use strict";
@@ -532,7 +537,6 @@ cp -R com.karolp.claudelimits.sdPlugin \
     .catch(function () {});
 })();
 </script>
-<script defer src="pomiar.js?v=168008b854" data-strona="claude-usage" data-hosty="karolwilczynski.com www.karolwilczynski.com" data-sciezki="/claude-usage-streamdeck/"></script>
 
 </body>
 </html>
